@@ -1,0 +1,429 @@
+{
+  "tool": "stripe-paypal-fee-calc",
+  "date": "2026-12-23",
+  "passed": 70,
+  "total": 70,
+  "failed": [],
+  "results": [
+    {
+      "id": "static.files",
+      "name": "핵심 파일 존재",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title에 주제·브랜드 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.description",
+      "name": "meta description 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.keywords",
+      "name": "meta keywords 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = 배포 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG title/description/url/image/type/locale en_US",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.twitter",
+      "name": "twitter summary_large_image",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.verify_meta",
+      "name": "google-site-verification meta tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots_txt",
+      "name": "robots.txt Allow + Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml loc + lastmod 2026-12-23",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rules.no_coupang",
+      "name": "영문 도구 규칙: coupang 문자열 0건 (HTML·config·app)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rules.official_links",
+      "name": "공식 출처 링크(Stripe·PayPal·Square) 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rules.disclaimer",
+      "name": "면책·비제휴 문구 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rules.rates_2026",
+      "name": "2026-12-23 확인 기준 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld.faq_count",
+      "name": "JSON-LD FAQPage 10문항",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "jsonld.webapp",
+      "name": "JSON-LD WebApplication",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld.faq_match",
+      "name": "JSON-LD FAQ 10문항이 화면 summary/답변과 완전 일치",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "config.promo",
+      "name": "config: ListingPull Pro 카드 URL·$9.99",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "config.affiliate",
+      "name": "config: EverBee 링크·rel·고지 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.default_best_name",
+      "name": "기본: Stripe 최저 수수료",
+      "ok": true,
+      "detail": "Stripe is the cheapest here"
+    },
+    {
+      "id": "ui.default_best_amount",
+      "name": "기본: Stripe net $96.80",
+      "ok": true,
+      "detail": "$96.80"
+    },
+    {
+      "id": "ui.default_best_sub",
+      "name": "기본: fee $3.20 (3.20%)",
+      "ok": true,
+      "detail": "Net payout on a $100.00 sale · fee $3.20 (3.20%)"
+    },
+    {
+      "id": "ui.default_quotes",
+      "name": "기본 카드: Stripe $96.80 · PayPal $96.02 · Square $96.40",
+      "ok": true,
+      "detail": "$96.80 / $96.02 / $96.40"
+    },
+    {
+      "id": "ui.default_best_badge",
+      "name": "Stripe 카드 Best 배지 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.compare_rows",
+      "name": "비교표 3행",
+      "ok": true,
+      "detail": "['Stripe BEST 2.9% + $0.30 — $3.20 $96.80 3.20% $100.00 —', 'PayPal 3.49% + $0.49 — $3.98 $96.02 3.98% $100.00 —', 'Square 3.3% + $0.30 — $3.60 $96.40 3.60% $100.00 —']"
+    },
+    {
+      "id": "ui.compare_values",
+      "name": "비교표 Stripe 행: fee $3.20 · net $96.80 · 3.20% · gross $100.00",
+      "ok": true,
+      "detail": "Stripe BEST 2.9% + $0.30 — $3.20 $96.80 3.20% $100.00 —"
+    },
+    {
+      "id": "ui.reverse_amount",
+      "name": "리버스: Stripe charge $103.30",
+      "ok": true,
+      "detail": "$103.30"
+    },
+    {
+      "id": "ui.reverse_sub",
+      "name": "리버스: fee $3.30 (3.19%)",
+      "ok": true,
+      "detail": "Gross charge to net $100.00 · fee $3.30 (3.19%)"
+    },
+    {
+      "id": "ui.reverse_label",
+      "name": "리버스: 입력 라벨 'Target net payout'",
+      "ok": true,
+      "detail": "TARGET NET PAYOUT USD"
+    },
+    {
+      "id": "ui.reverse_table",
+      "name": "리버스: PayPal gross $104.12 · Square $103.72",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.intl_fx_stripe",
+      "name": "국제카드+환전: Stripe net $94.30 (fee $5.70)",
+      "ok": true,
+      "detail": "$94.30 / Fee $5.70 · 5.70% effective"
+    },
+    {
+      "id": "ui.intl_fx_paypal",
+      "name": "국제카드+환전: PayPal net $90.52 (fee $9.48)",
+      "ok": true,
+      "detail": "$90.52 / Fee $9.48 · 9.48% effective"
+    },
+    {
+      "id": "ui.intl_fx_square",
+      "name": "국제카드+환전: Square net $94.90 (fee $5.10)",
+      "ok": true,
+      "detail": "$94.90 / Fee $5.10 · 5.10% effective"
+    },
+    {
+      "id": "ui.intl_fx_best",
+      "name": "국제카드+환전: Square 최저",
+      "ok": true,
+      "detail": "Square is the cheapest here"
+    },
+    {
+      "id": "ui.intl_fx_note",
+      "name": "적용 조건 note 표시",
+      "ok": true,
+      "detail": "Applied: international card +1.5% · currency conversion: Stripe +1% / PayPal 4% / Square n/a."
+    },
+    {
+      "id": "ui.inperson_best",
+      "name": "대면: PayPal 최저 net $97.62",
+      "ok": true,
+      "detail": "PayPal is the cheapest here $97.62"
+    },
+    {
+      "id": "ui.inperson_values",
+      "name": "대면: Stripe $97.25 · Square $97.25 · PayPal fee $2.38",
+      "ok": true,
+      "detail": "$97.25 / $97.25 / Fee $2.38 · 2.38% effective"
+    },
+    {
+      "id": "ui.square_plus_rate",
+      "name": "Square Plus: $100 fee $3.20 (2.9% + $0.30)",
+      "ok": true,
+      "detail": "Fee $3.20 · 3.20% effective"
+    },
+    {
+      "id": "ui.square_plus_monthly",
+      "name": "Square Plus 월 비용 $369 (320+49) · 3.69%",
+      "ok": true,
+      "detail": "Monthly at 100 sales: $369.00 fees · 3.69% effective (incl. $49.00 plan)"
+    },
+    {
+      "id": "ui.monthly_others",
+      "name": "Stripe 월 비용 $320 · PayPal $398",
+      "ok": true,
+      "detail": "Monthly at 100 sales: $320.00 fees · 3.20% effective / Monthly at 100 sales: $398.00 fees · 3.98% effective"
+    },
+    {
+      "id": "ui.billing",
+      "name": "Stripe Billing: Stripe fee $3.90 → Square 최저",
+      "ok": true,
+      "detail": "Fee $3.90 · 3.90% effective / Square is the cheapest here"
+    },
+    {
+      "id": "model.js_vs_python",
+      "name": "JS 계산 = Python 독립모델 (8개 케이스 × 3개 결제사)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.promo_active",
+      "name": "자사 상품 카드(ListingPull Pro) 활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.promo_rel",
+      "name": "상품 카드 rel=noopener sponsored",
+      "ok": true,
+      "detail": "noopener sponsored"
+    },
+    {
+      "id": "slots.aff_active",
+      "name": "EverBee 에디터 팁 인셋 활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.aff_rel",
+      "name": "제휴 인셋 rel=sponsored noopener",
+      "ok": true,
+      "detail": "sponsored noopener"
+    },
+    {
+      "id": "slots.aff_disclosure",
+      "name": "제휴 고지 문구 정확 일치",
+      "ok": true,
+      "detail": "Affiliate link — we may earn a commission at no extra cost to you."
+    },
+    {
+      "id": "slots.aff_disclosure_style",
+      "name": "제휴 고지 11px 회색",
+      "ok": true,
+      "detail": "11px"
+    },
+    {
+      "id": "slots.aff_below_ref_table",
+      "name": "제휴 인셋이 수수료 레퍼런스 표 바로 아래",
+      "ok": true,
+      "detail": "{'tableBottom': 2480, 'affTop': 2559}"
+    },
+    {
+      "id": "slots.promo_bottom",
+      "name": "상품 카드가 페이지 하단(결과·본문 아래)에 위치",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "desktop.console",
+      "name": "데스크톱 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.pageerror",
+      "name": "데스크톱 페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.external_requests",
+      "name": "데스크톱 외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.failed_requests",
+      "name": "데스크톱 리소스 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "mobile.overflow.initial",
+      "name": "모바일 390 가로 스크롤 없음 (initial)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.reverse_intl_fx",
+      "name": "모바일 390 가로 스크롤 없음 (reverse_intl_fx)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.volume_extra",
+      "name": "모바일 390 가로 스크롤 없음 (volume_extra)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.faq_open",
+      "name": "모바일 390 가로 스크롤 없음 (faq_open)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.touch_targets",
+      "name": "터치 요소 높이 36px 이상",
+      "ok": true,
+      "detail": "36"
+    },
+    {
+      "id": "mobile.console",
+      "name": "모바일 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "mobile.pageerror",
+      "name": "모바일 페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 이미지 previews/og.png (1200×630)",
+      "ok": true,
+      "detail": "(1200, 630) 105997b"
+    },
+    {
+      "id": "preview.landing_png",
+      "name": "스크린샷 previews/landing.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.result_png",
+      "name": "스크린샷 previews/result.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.compare_png",
+      "name": "스크린샷 previews/compare.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.reference_png",
+      "name": "스크린샷 previews/reference.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.affiliate_inset_png",
+      "name": "스크린샷 previews/affiliate_inset.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.promo_card_png",
+      "name": "스크린샷 previews/promo_card.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.mobile_landing_png",
+      "name": "스크린샷 previews/mobile_landing.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.mobile_result_png",
+      "name": "스크린샷 previews/mobile_result.png",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

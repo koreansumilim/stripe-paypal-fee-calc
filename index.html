@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F8F5EC">
+  <title>Stripe vs PayPal vs Square Fee Calculator (2026) — Fees &amp; Reverse Payout | FeeClear</title>
+  <meta name="description" content="Free fee calculator comparing Stripe, PayPal and Square US rates for 2026: online 2.9% + $0.30 vs PayPal Checkout 3.49% + $0.49 vs Square 3.3% + $0.30, plus international card fees, currency conversion, in-person rates and a reverse payout (gross-up) calculator showing exactly what to charge to net a target amount.">
+  <meta name="keywords" content="stripe fee calculator, paypal fee calculator, square fee calculator, stripe vs paypal vs square, payment processor fee comparison 2026, reverse payout calculator, gross up calculator, stripe international card fee, paypal currency conversion fee, square online payment fee, square processing fee 2026, stripe 2.9% + 30 cents, paypal 3.49% + 49 cents, how much does stripe charge, how much does paypal charge, merchant fees comparison">
+  <meta name="author" content="FeeClear">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/stripe-paypal-fee-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FeeClear — Stripe vs PayPal vs Square Fee Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Stripe vs PayPal vs Square Fee Calculator (2026) — Fees &amp; Reverse Payout | FeeClear">
+  <meta property="og:description" content="See exactly what Stripe, PayPal and Square keep on a $100 sale — and how much to charge to net a target payout. 2026 US rates, international and FX fees included.">
+  <meta property="og:url" content="https://koreansumilim.github.io/stripe-paypal-fee-calc/">
+  <meta property="og:image" content="https://koreansumilim.github.io/stripe-paypal-fee-calc/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FeeClear — Stripe vs PayPal vs Square Fee Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stripe vs PayPal vs Square Fee Calculator — FeeClear">
+  <meta name="twitter:description" content="Compare 2026 processing fees and reverse-calculate the gross charge that nets your target payout.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/stripe-paypal-fee-calc/previews/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F5E4A'/%3E%3Cpath d='M18 40c6-14 22-14 28 0' fill='none' stroke='%23E7F1EA' stroke-width='4.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='28' r='5' fill='%23EF9A7E'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does Stripe charge per transaction in 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Stripe's standard US pricing is 2.9% + $0.30 per successful domestic online card payment. Add 1.5% for international cards, 1% if currency conversion is required and 0.5% for manually entered cards. In-person Terminal payments are 2.7% + $0.05. Stripe Billing is an optional 0.7% of Billing volume, dispute fees are $15.00, and Instant Payouts cost 1.5% with a $0.50 minimum."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does PayPal charge for a $100 sale?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "With PayPal's standard US merchant rate for PayPal Checkout (3.49% + $0.49), a $100 domestic sale costs $3.98 in fees and leaves $96.02. International commercial transactions add 1.50%, and PayPal's currency conversion spread is 4.00% when it converts a payment for goods or services. Card-present payments through PayPal Point of Sale are 2.29% + $0.09, and standard credit or debit card payments are 2.99% + $0.49."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Square charge online vs in person?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On Square's Free plan, online payments and invoices are 3.3% + $0.30 and in-person tap, dip or swipe payments are 2.6% + $0.15. Square's Online API is 2.9% + $0.30, manual entry or card on file is 3.5% + $0.15, and international cards add 1.5%. Square Plus ($49/month per location) lowers online to 2.9% + $0.30 and in-person to 2.5% + $0.15; Square Premium ($149/month) is 2.9% + $0.30 online and 2.4% + $0.15 in person."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which is cheaper: Stripe, PayPal or Square?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the payment type and ticket size. For a domestic online card payment, Stripe at 2.9% + $0.30 and Square's Online API at 2.9% + $0.30 are cheaper than PayPal Checkout at 3.49% + $0.49; Square's standard website rate on the Free plan is 3.3% + $0.30. In person, PayPal POS at 2.29% + $0.09 and Square at 2.6% + $0.15 can beat Stripe Terminal at 2.7% + $0.05 on larger tickets, while fixed fees matter more on small tickets. Enter your own amount and options in the calculator above for your case."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I calculate a reverse payout (gross-up)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use gross = (net target + fixed fee) ÷ (1 − percentage fee). For example, to net $100 on a Stripe domestic online payment: ($100 + $0.30) ÷ (1 − 0.029) = $103.30, so the fee is $3.30. With PayPal Checkout: ($100 + $0.49) ÷ (1 − 0.0349) = $104.12, a $4.12 fee. Switch the calculator to Reverse mode to gross up all three providers at once, including international and currency-conversion add-ons."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What extra fees apply to international cards and currency conversion?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Stripe adds 1.5% for international cards and 1% when currency conversion is required. PayPal adds 1.50% for international commercial transactions and a 4.00% currency conversion spread when it converts a payment for goods or services. Square adds 1.5% for cards issued outside the US and settles in local currency, so a currency-conversion fee is not modelled. These add-ons stack on top of the base percentage rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Square's monthly plan fee change the comparison?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, at higher volume. Square Plus is $49/month per location and Square Premium is $149/month per location, each lowering processing rates (Plus: 2.9% + $0.30 online, 2.5% + $0.15 in person; Premium: 2.9% + $0.30 online, 2.4% + $0.15 in person). Enter how many sales you make per month at this size and the calculator adds the Square plan fee when comparing monthly cost. Stripe and PayPal do not charge a monthly fee on standard pricing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are there other fees like disputes or instant payouts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Stripe charges a $15.00 dispute (chargeback) fee, 1.5% for Instant Payouts (minimum $0.50), and 0.7% of Billing volume for Stripe Billing if you use it. PayPal charges 1.5% for instant withdrawals (minimum $0.50); standard transfers to a linked bank account are free when no currency conversion is involved. Square's standard ACH is 1% with a $1 minimum, and Afterpay is 6% + $0.30. These per-event fees are not included in the per-transaction comparison unless noted."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are these rates current for 2026–2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The rates were checked on December 23, 2026 against the official US pricing pages of Stripe, PayPal and Square. They reflect standard pricing for typical US merchants in USD; custom or negotiated pricing may be lower, and rates can change at any time. Fees also vary by country and account type, so confirm your exact rates in your provider dashboard before pricing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this calculator include taxes or give financial advice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Results are estimates of processing fees before income tax, sales tax, VAT or GST, and tax on fees itself is not included. FeeClear is an independent tool and is not affiliated with, endorsed by, or sponsored by Stripe, PayPal or Square. Treat the numbers as planning estimates, not financial or tax advice, and verify fees in your provider account."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "FeeClear — Stripe vs PayPal vs Square Fee Calculator",
+    "url": "https://koreansumilim.github.io/stripe-paypal-fee-calc/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "en",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "FeeClear" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#calc">Skip to the calculator</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="FeeClear home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+            <path d="M9 25c4-10 18-10 22 0" stroke="#E7F1EA" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="20" cy="16.5" r="3.4" fill="#EF9A7E"/>
+            <path d="M11 29h18" stroke="#D5B77A" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>FeeClear</strong>
+          <small>Fee &amp; reverse payout calculator</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#calc">Calculator</a>
+        <a href="#reference">Fee table</a>
+        <a href="#guide">Guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================== HERO (editorial masthead) ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="masthead">
+          <span>FEE CLEAR · THE PAYMENTS EDITION</span>
+          <span>Issue 2026 · Checked Dec 23, 2026</span>
+          <span>STRIPE · PAYPAL · SQUARE</span>
+        </div>
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Free calculator · No signup · Runs in your browser</p>
+            <h1 id="hero-title">Keep more of<br><em>every sale.</em></h1>
+            <p class="hero-sub">Stripe, PayPal and Square all quote a simple rate — until international cards, currency conversion and fixed fees change the math. Compare what each provider actually keeps on a sale, and reverse-calculate the gross charge that nets your target payout.</p>
+            <div class="hero-chips" aria-label="Key features">
+              <span class="chip chip-sage">2026 US rates</span>
+              <span class="chip chip-coral">Reverse payout</span>
+              <span class="chip chip-ivory">International &amp; FX fees</span>
+            </div>
+          </div>
+          <aside class="hero-card" aria-hidden="true">
+            <p class="hero-card-kicker">On a $100 online sale</p>
+            <div class="hero-row"><span>Stripe</span><i style="width:97%"></i><b>$96.80</b></div>
+            <div class="hero-row"><span>PayPal</span><i style="width:96%"></i><b>$96.02</b></div>
+            <div class="hero-row"><span>Square</span><i style="width:96.4%"></i><b>$96.40</b></div>
+            <p class="hero-card-note">Standard US domestic online card rates · 2026</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CALCULATOR ============================== -->
+    <section id="calc" class="calc-section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">The calculator</p>
+          <h2 id="calc-title">Fee &amp; reverse payout calculator</h2>
+        </div>
+
+        <div class="calc-grid">
+          <div class="card form-card">
+            <div class="mode-tabs" role="group" aria-label="Calculation mode">
+              <button type="button" class="mode-tab is-on" data-mode="forward" aria-pressed="true">Forward — fee on a sale</button>
+              <button type="button" class="mode-tab" data-mode="reverse" aria-pressed="false">Reverse — net target payout</button>
+            </div>
+
+            <form id="fee-form" novalidate>
+              <div class="field">
+                <label for="fc-amount" id="fc-amount-label">Sale amount <span class="unit">USD</span></label>
+                <input type="number" id="fc-amount" name="fc-amount" min="0" step="0.01" inputmode="decimal" value="100" autocomplete="off">
+                <div class="chips" role="group" aria-label="Quick amounts">
+                  <button type="button" class="chip-btn" data-amount="10">$10</button>
+                  <button type="button" class="chip-btn" data-amount="25">$25</button>
+                  <button type="button" class="chip-btn" data-amount="50">$50</button>
+                  <button type="button" class="chip-btn" data-amount="100">$100</button>
+                  <button type="button" class="chip-btn" data-amount="500">$500</button>
+                  <button type="button" class="chip-btn" data-amount="1000">$1,000</button>
+                </div>
+                <p class="field-hint" id="fc-amount-hint">Enter the amount you charge the customer. The calculator shows what lands in your account after each provider’s fee.</p>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="fc-txtype">Payment type</label>
+                  <select id="fc-txtype" name="fc-txtype">
+                    <option value="online" selected>Online checkout (card not present)</option>
+                    <option value="inPerson">In person (card present)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fc-square-plan">Square plan</label>
+                  <select id="fc-square-plan" name="fc-square-plan">
+                    <option value="free" selected>Square Free — $0/mo</option>
+                    <option value="plus">Square Plus — $49/mo per location</option>
+                    <option value="premium">Square Premium — $149/mo per location</option>
+                  </select>
+                </div>
+              </div>
+
+              <fieldset class="check-group">
+                <legend>Add-ons</legend>
+                <label class="check-line" for="fc-intl">
+                  <input type="checkbox" id="fc-intl" name="fc-intl">
+                  <span><strong>International card</strong><small>+1.5% for Stripe, PayPal and Square</small></span>
+                </label>
+                <label class="check-line" for="fc-fx">
+                  <input type="checkbox" id="fc-fx" name="fc-fx">
+                  <span><strong>Currency conversion required</strong><small>Stripe +1% · PayPal +4% · Square settles in local currency</small></span>
+                </label>
+                <label class="check-line" for="fc-billing">
+                  <input type="checkbox" id="fc-billing" name="fc-billing">
+                  <span><strong>Stripe Billing add-on</strong><small>+0.7% of Billing volume (Stripe only)</small></span>
+                </label>
+              </fieldset>
+
+              <div class="field">
+                <label for="fc-volume">Sales per month at this size <span class="unit">optional</span></label>
+                <input type="number" id="fc-volume" name="fc-volume" min="0" step="1" inputmode="numeric" value="0" autocomplete="off">
+                <p class="field-hint">Enter a count (e.g. 100) to include Square’s monthly plan fee in the comparison. Leave 0 for a single-sale view.</p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="calc-submit">Calculate fees</button>
+                <button type="button" class="btn btn-ghost" id="fee-reset">Reset</button>
+                <button type="button" class="btn btn-mini" id="copy-link">Copy link</button>
+              </div>
+              <p class="form-footnote">Your numbers stay in this browser — nothing is uploaded.</p>
+            </form>
+          </div>
+
+          <div class="result-stack">
+            <div class="card result-card" id="result-card" aria-live="polite">
+              <p class="result-kicker" id="fc-best-kicker">Lowest fee for this sale</p>
+              <h3 class="result-title" id="fc-best-name">Stripe is the cheapest here</h3>
+              <strong class="result-main" id="fc-best-amount">$96.80</strong>
+              <p class="result-sub" id="fc-best-sub">Net payout on a $100.00 sale · fee $3.20 (3.20%)</p>
+              <p class="result-spread" id="fc-spread">Spread between cheapest and priciest: $0.78</p>
+
+              <div class="quote-grid">
+                <div class="quote-card" id="quote-stripe">
+                  <div class="quote-top"><span class="quote-name">Stripe</span><span class="quote-badge" id="quote-stripe-badge" hidden>Best</span></div>
+                  <strong class="quote-main" id="quote-stripe-main">$96.80</strong>
+                  <span class="quote-sub" id="quote-stripe-sub">Fee $3.20 · 3.20% effective</span>
+                  <span class="quote-rate" id="quote-stripe-rate">2.90% + $0.30</span>
+                  <span class="quote-monthly" id="quote-stripe-monthly" hidden></span>
+                </div>
+                <div class="quote-card" id="quote-paypal">
+                  <div class="quote-top"><span class="quote-name">PayPal</span><span class="quote-badge" id="quote-paypal-badge" hidden>Best</span></div>
+                  <strong class="quote-main" id="quote-paypal-main">$96.02</strong>
+                  <span class="quote-sub" id="quote-paypal-sub">Fee $3.98 · 3.98% effective</span>
+                  <span class="quote-rate" id="quote-paypal-rate">3.49% + $0.49</span>
+                  <span class="quote-monthly" id="quote-paypal-monthly" hidden></span>
+                </div>
+                <div class="quote-card" id="quote-square">
+                  <div class="quote-top"><span class="quote-name">Square</span><span class="quote-badge" id="quote-square-badge" hidden>Best</span></div>
+                  <strong class="quote-main" id="quote-square-main">$96.40</strong>
+                  <span class="quote-sub" id="quote-square-sub">Fee $3.60 · 3.60% effective</span>
+                  <span class="quote-rate" id="quote-square-rate">3.30% + $0.30</span>
+                  <span class="quote-monthly" id="quote-square-monthly" hidden></span>
+                </div>
+              </div>
+
+              <p class="result-note" id="fc-note">Standard US rates, USD settlement. Add international cards, currency conversion or in-person rates above.</p>
+              <div class="result-actions">
+                <button type="button" class="btn btn-soft" id="copy-result">Copy result</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================== Comparison table ============================== -->
+        <div class="card table-card">
+          <div class="table-head">
+            <h3>Side by side</h3>
+            <p>Every provider on the same sale — forward net payout and reverse gross-up</p>
+          </div>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Provider</th>
+                  <th scope="col" class="num">Base rate</th>
+                  <th scope="col" class="num">Add-ons</th>
+                  <th scope="col" class="num">Fee</th>
+                  <th scope="col" class="num">Net payout<br><small>(on this sale)</small></th>
+                  <th scope="col" class="num">Effective</th>
+                  <th scope="col" class="num">To net this amount,<br><small>charge</small></th>
+                  <th scope="col" class="num">Monthly cost<br><small>(if volume set)</small></th>
+                </tr>
+              </thead>
+              <tbody id="fc-compare-body"></tbody>
+            </table>
+          </div>
+          <p class="table-foot">Forward columns show fees on the entered sale amount; the “to net this amount” column solves gross = (net + fixed fee) ÷ (1 − percentage fee). Square’s monthly plan fee is added only when you enter sales per month. USD-denominated US merchant, standard pricing, before tax on fees.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FEE REFERENCE ============================== -->
+    <section id="reference" class="reference-section" aria-labelledby="reference-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">The rate sheet</p>
+          <h2 id="reference-title">2026 US fee reference: Stripe vs PayPal vs Square</h2>
+        </div>
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="ref-table">
+              <thead>
+                <tr>
+                  <th scope="col">Fee</th>
+                  <th scope="col">Stripe</th>
+                  <th scope="col">PayPal</th>
+                  <th scope="col">Square</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Online / card-not-present (domestic)</th><td>2.9% + $0.30</td><td>3.49% + $0.49 <small>(PayPal Checkout)</small></td><td>3.3% + $0.30 <small>(Square Free website &amp; invoice)</small></td></tr>
+                <tr><th scope="row">Online API / developer</th><td>2.9% + $0.30</td><td>—</td><td>2.9% + $0.30 <small>(Online API)</small></td></tr>
+                <tr><th scope="row">In person (card present)</th><td>2.7% + $0.05 <small>(Terminal)</small></td><td>2.29% + $0.09 <small>(PayPal POS)</small></td><td>2.6% + $0.15 <small>(Free) · 2.5% + $0.15 (Plus) · 2.4% + $0.15 (Premium)</small></td></tr>
+                <tr><th scope="row">Manual entry / card on file</th><td>+0.5% on online rate</td><td>3.49% + $0.09 <small>(POS manual entry)</small></td><td>3.5% + $0.15</td></tr>
+                <tr><th scope="row">International card</th><td>+1.5%</td><td>+1.50% <small>(international commercial)</small></td><td>+1.5%</td></tr>
+                <tr><th scope="row">Currency conversion</th><td>+1% if conversion required</td><td>4.00% spread <small>(goods &amp; services)</small></td><td>Not offered — settles in local currency</td></tr>
+                <tr><th scope="row">Monthly plan fee</th><td>$0</td><td>$0</td><td>$0 (Free) · $49 (Plus) · $149 (Premium) per location</td></tr>
+                <tr><th scope="row">Dispute / chargeback</th><td>$15.00 per dispute</td><td>Per PayPal policy</td><td>Per Square policy</td></tr>
+                <tr><th scope="row">Instant payout / withdrawal</th><td>1.5% (min $0.50)</td><td>1.5% (min $0.50); standard bank transfer free</td><td>Standard transfer per schedule</td></tr>
+                <tr><th scope="row">ACH / bank debit</th><td>0.8% (cap $5.00)</td><td>—</td><td>1% (min $1, cap $5)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-foot">Checked December 23, 2026 on each provider’s official US pricing pages. Standard pricing for typical US merchants in USD; custom rates, tax on fees and regional differences are not shown. Rates can change — confirm in your provider dashboard.</p>
+        </div>
+
+        <!-- Editor's tip inset (EverBee affiliate) — rendered from config.js -->
+        <div id="affiliate-slot" class="affiliate-slot" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============================== GUIDE ============================== -->
+    <section id="guide" class="guide-section" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">The fine print, explained</p>
+          <h2 id="guide-title">Why the sticker rate isn’t the whole fee</h2>
+        </div>
+        <div class="guide-grid">
+          <article class="editorial-card card">
+            <span class="editorial-no">01</span>
+            <h3>The fixed fee hurts small tickets most</h3>
+            <p>On a $10 sale, Stripe’s 2.9% + $0.30 works out to 5.9% — nearly double the headline rate. On a $500 sale the same rate is 2.96%. That’s why a processor that looks identical on paper can win or lose depending on your average order value. Use the calculator with your real average ticket before choosing a provider.</p>
+          </article>
+          <article class="editorial-card card">
+            <span class="editorial-no">02</span>
+            <h3>International cards and FX stack on top</h3>
+            <p>A card issued outside the US adds 1.5% at Stripe, PayPal and Square. If the payment also needs currency conversion, Stripe adds 1% and PayPal adds a 4% conversion spread, while Square settles in local currency and does not offer conversion. A $100 international sale that needs conversion can cost 5.4% + $0.30 at Stripe and 8.99% + $0.49 at PayPal — the reverse-payout calculator shows the gross you need to charge to still net your target.</p>
+          </article>
+          <article class="editorial-card card">
+            <span class="editorial-no">03</span>
+            <h3>Square’s plan fee is a volume decision</h3>
+            <p>Square Plus ($49/month per location) drops online to 2.9% + $0.30 and in-person to 2.5% + $0.15; Premium ($149/month) drops in-person to 2.4% + $0.15. On Square Free’s online rate of 3.3% + $0.30, the 0.4-point saving on Plus pays off the $49 fee at roughly $12,250/month in online sales. Enter your monthly sale count in the calculator and compare total monthly cost, not just the per-sale rate.</p>
+          </article>
+          <article class="editorial-card card">
+            <span class="editorial-no">04</span>
+            <h3>In person is a different rate card</h3>
+            <p>Card-present payments cost less everywhere: Stripe Terminal 2.7% + $0.05, PayPal Point of Sale 2.29% + $0.09, Square 2.6% + $0.15 on the Free plan. On a $20 sale, Square costs $0.67, PayPal POS $0.55 and Stripe Terminal $0.59; on a $100 sale, Square $2.75, PayPal POS $2.38 and Stripe Terminal $2.75. Stripe’s Tap to Pay adds $0.10 per authorization, making a phone tap 2.7% + $0.15.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Questions, answered</p>
+          <h2 id="faq-title">FeeClear FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How much does Stripe charge per transaction in 2026?</summary>
+            <p>Stripe's standard US pricing is 2.9% + $0.30 per successful domestic online card payment. Add 1.5% for international cards, 1% if currency conversion is required and 0.5% for manually entered cards. In-person Terminal payments are 2.7% + $0.05. Stripe Billing is an optional 0.7% of Billing volume, dispute fees are $15.00, and Instant Payouts cost 1.5% with a $0.50 minimum.</p>
+          </details>
+          <details>
+            <summary>How much does PayPal charge for a $100 sale?</summary>
+            <p>With PayPal's standard US merchant rate for PayPal Checkout (3.49% + $0.49), a $100 domestic sale costs $3.98 in fees and leaves $96.02. International commercial transactions add 1.50%, and PayPal's currency conversion spread is 4.00% when it converts a payment for goods or services. Card-present payments through PayPal Point of Sale are 2.29% + $0.09, and standard credit or debit card payments are 2.99% + $0.49.</p>
+          </details>
+          <details>
+            <summary>How much does Square charge online vs in person?</summary>
+            <p>On Square's Free plan, online payments and invoices are 3.3% + $0.30 and in-person tap, dip or swipe payments are 2.6% + $0.15. Square's Online API is 2.9% + $0.30, manual entry or card on file is 3.5% + $0.15, and international cards add 1.5%. Square Plus ($49/month per location) lowers online to 2.9% + $0.30 and in-person to 2.5% + $0.15; Square Premium ($149/month) is 2.9% + $0.30 online and 2.4% + $0.15 in person.</p>
+          </details>
+          <details>
+            <summary>Which is cheaper: Stripe, PayPal or Square?</summary>
+            <p>It depends on the payment type and ticket size. For a domestic online card payment, Stripe at 2.9% + $0.30 and Square's Online API at 2.9% + $0.30 are cheaper than PayPal Checkout at 3.49% + $0.49; Square's standard website rate on the Free plan is 3.3% + $0.30. In person, PayPal POS at 2.29% + $0.09 and Square at 2.6% + $0.15 can beat Stripe Terminal at 2.7% + $0.05 on larger tickets, while fixed fees matter more on small tickets. Enter your own amount and options in the calculator above for your case.</p>
+          </details>
+          <details>
+            <summary>How do I calculate a reverse payout (gross-up)?</summary>
+            <p>Use gross = (net target + fixed fee) ÷ (1 − percentage fee). For example, to net $100 on a Stripe domestic online payment: ($100 + $0.30) ÷ (1 − 0.029) = $103.30, so the fee is $3.30. With PayPal Checkout: ($100 + $0.49) ÷ (1 − 0.0349) = $104.12, a $4.12 fee. Switch the calculator to Reverse mode to gross up all three providers at once, including international and currency-conversion add-ons.</p>
+          </details>
+          <details>
+            <summary>What extra fees apply to international cards and currency conversion?</summary>
+            <p>Stripe adds 1.5% for international cards and 1% when currency conversion is required. PayPal adds 1.50% for international commercial transactions and a 4.00% currency conversion spread when it converts a payment for goods or services. Square adds 1.5% for cards issued outside the US and settles in local currency, so a currency-conversion fee is not modelled. These add-ons stack on top of the base percentage rate.</p>
+          </details>
+          <details>
+            <summary>Does Square's monthly plan fee change the comparison?</summary>
+            <p>Yes, at higher volume. Square Plus is $49/month per location and Square Premium is $149/month per location, each lowering processing rates (Plus: 2.9% + $0.30 online, 2.5% + $0.15 in person; Premium: 2.9% + $0.30 online, 2.4% + $0.15 in person). Enter how many sales you make per month at this size and the calculator adds the Square plan fee when comparing monthly cost. Stripe and PayPal do not charge a monthly fee on standard pricing.</p>
+          </details>
+          <details>
+            <summary>Are there other fees like disputes or instant payouts?</summary>
+            <p>Yes. Stripe charges a $15.00 dispute (chargeback) fee, 1.5% for Instant Payouts (minimum $0.50), and 0.7% of Billing volume for Stripe Billing if you use it. PayPal charges 1.5% for instant withdrawals (minimum $0.50); standard transfers to a linked bank account are free when no currency conversion is involved. Square's standard ACH is 1% with a $1 minimum, and Afterpay is 6% + $0.30. These per-event fees are not included in the per-transaction comparison unless noted.</p>
+          </details>
+          <details>
+            <summary>Are these rates current for 2026–2027?</summary>
+            <p>The rates were checked on December 23, 2026 against the official US pricing pages of Stripe, PayPal and Square. They reflect standard pricing for typical US merchants in USD; custom or negotiated pricing may be lower, and rates can change at any time. Fees also vary by country and account type, so confirm your exact rates in your provider dashboard before pricing.</p>
+          </details>
+          <details>
+            <summary>Does this calculator include taxes or give financial advice?</summary>
+            <p>No. Results are estimates of processing fees before income tax, sales tax, VAT or GST, and tax on fees itself is not included. FeeClear is an independent tool and is not affiliated with, endorsed by, or sponsored by Stripe, PayPal or Square. Treat the numbers as planning estimates, not financial or tax advice, and verify fees in your provider account.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SOURCES ============================== -->
+    <section id="sources" class="sources-section" aria-labelledby="sources-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Sources</p>
+          <h2 id="sources-title">Official rate pages we checked</h2>
+        </div>
+        <div class="source-grid">
+          <a class="source-link card" href="https://stripe.com/payments/pricing" target="_blank" rel="noopener">
+            <span class="source-kicker">Stripe</span>
+            <strong>Payments pricing — US</strong>
+            <span>2.9% + $0.30 online · 2.7% + $0.05 Terminal · +1.5% international · +1% FX</span>
+          </a>
+          <a class="source-link card" href="https://www.paypal.com/us/business/paypal-business-fees" target="_blank" rel="noopener">
+            <span class="source-kicker">PayPal</span>
+            <strong>Merchant &amp; business fees — US (updated Nov 4, 2026)</strong>
+            <span>Checkout 3.49% + $0.49 · +1.50% international · 4.00% conversion spread</span>
+          </a>
+          <a class="source-link card" href="https://squareup.com/us/en/pricing" target="_blank" rel="noopener">
+            <span class="source-kicker">Square</span>
+            <strong>Processing fees &amp; plans — US</strong>
+            <span>Free 3.3% + $0.30 online · 2.6% + $0.15 in person · +1.5% international</span>
+          </a>
+          <a class="source-link card" href="https://www.paypal.com/us/business/pos-system/pricing" target="_blank" rel="noopener">
+            <span class="source-kicker">PayPal</span>
+            <strong>Point of Sale pricing — US</strong>
+            <span>Card present 2.29% + $0.09 · manual entry 3.49% + $0.09</span>
+          </a>
+          <a class="source-link card" href="https://squareup.com/help/us/en/article/5068-what-are-square-s-fees" target="_blank" rel="noopener">
+            <span class="source-kicker">Square</span>
+            <strong>Learn about Square fees (Help Center)</strong>
+            <span>Plan rates · Online API · ACH · international transaction fee</span>
+          </a>
+          <a class="source-link card" href="https://docs.stripe.com/payouts/instant-payouts" target="_blank" rel="noopener">
+            <span class="source-kicker">Stripe</span>
+            <strong>Instant Payouts documentation</strong>
+            <span>1.5% (min $0.50) · dispute fees · payout timing</span>
+          </a>
+        </div>
+
+        <div class="disclaimer card" id="disclaimer">
+          <h3>Estimate, not advice</h3>
+          <p>FeeClear is an independent calculator and is <strong>not affiliated with, endorsed by, or sponsored by Stripe, PayPal or Square</strong>. Rates reflect US standard pricing in USD for typical merchants, checked <strong>December 23, 2026</strong>, and exclude tax on fees, custom pricing, chargeback events, hardware and optional add-ons unless you select them. Actual fees depend on your country, account, payment method and volume — confirm in your provider dashboard before pricing. Results are estimates for planning, not financial or tax advice.</p>
+          <p class="disclaimer-meta">Checked 2026-12-23 · Stripe US pricing · PayPal US merchant fees (updated 2026-11-04) · Square US pricing (2026 plans)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Own product card (English tool: own product only) -->
+  <div class="slot-stack">
+    <div id="promo-slot" class="container slot" hidden></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">FeeClear</p>
+        <p class="footer-desc">Stripe vs PayPal vs Square fee &amp; reverse payout calculator · 2026 US rates · free web tool</p>
+      </div>
+      <div class="footer-meta">
+        <a href="#calc">Calculator</a>
+        <a href="#reference">Fee table</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
